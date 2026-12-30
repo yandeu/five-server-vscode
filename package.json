@@ -200,7 +200,7 @@
   },
   "dependencies": {
     "bufferutil": "^4.0.5",
-    "five-server": "^0.6.1"
+    "five-server": "^0.6.3"
   },
   "devDependencies": {
     "@types/glob": "^7.2.0",
